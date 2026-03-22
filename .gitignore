@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+
+# Data files (too large for git)
+replay_data/
+*.npz
+training_data.npz
+phase_ml_data.npz
+
+# Round-specific data (regeneratable)
+round*_observations.json
+round*_predictions*.npz
+
+# Logs and credentials
+test_api_log.json
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
